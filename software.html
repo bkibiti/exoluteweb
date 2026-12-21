@@ -16,33 +16,7 @@
         <div class="lds-ellipsis"><div></div><div></div><div></div><div></div></div>
     </div>
 
-    <header class="ve-header" id="ve-sticky">
-        <div class="container-fluid ve-nav-wrap">
-            <div class="ve-logo">
-                <a href="index.html"><img src="img/core-img/exolute-logo-light.png" alt="Exolute Company Limited" class="ve-logo-img"></a>
-            </div>
-            <nav class="ve-nav" aria-label="Main">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="services.html">Supplies</a></li>
-                    <li><a href="software.html" class="active" aria-current="page">Software</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </nav>
-            <div class="ve-nav-cta"><a href="contact.html" class="ve-cta-btn">Request a Quote <i class="fa fa-arrow-right"></i></a></div>
-            <button class="ve-toggler" id="ve-toggle" type="button" aria-label="Open menu" aria-controls="ve-mobile-menu"><span></span><span></span><span></span></button>
-        </div>
-        <div class="ve-mobile-menu" id="ve-mobile-menu">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="services.html">Supplies</a></li>
-                <li><a href="software.html" aria-current="page">Software</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </div>
-    </header>
+    <div id="site-header"></div>
 
     <!-- A) HERO -->
     <section class="ve-sw-hero ve-dark-section">
@@ -54,8 +28,8 @@
             <h1>Move your records out of <span>notebooks and spreadsheets</span></h1>
             <p>Exolute builds web systems for organisations in Tanzania, and runs its own product, eMichango.</p>
             <div class="ve-hero-btns">
-                <a href="#enquiry" class="ve-btn-primary">Tell us what you need</a>
-                <a href="#emichango" class="ve-btn-ghost">See eMichango</a>
+                <a href="contact.html" class="ve-btn-primary">Tell us what you need</a>
+                <a href="https://emichango.co.tz" class="ve-btn-ghost" target="_blank" rel="noopener">See eMichango</a>
             </div>
         </div>
     </section>
@@ -67,14 +41,14 @@
         <div class="container">
             <div class="ve-section-header text-center">
                 <span class="ve-section-tag">What We Build</span>
-                <h2>Software development <span>services</span></h2>
+                <h2>Custom apps, websites <span>and workflow automations</span></h2>
                 <p>When no ready-made product fits, we build one with you.</p>
             </div>
             <div class="ve-services-grid">
                 <div class="ve-service-card">
                     <div class="ve-service-icon"><i class="fa fa-sitemap"></i></div>
-                    <h4>Custom web systems</h4>
-                    <p>Records, approvals, payments and reports in one place, with a login for each role.</p>
+                    <h4>Custom apps</h4>
+                    <p>Web systems for records, approvals, payments and reports in one place, with a login for each role.</p>
                 </div>
                 <div class="ve-service-card">
                     <div class="ve-service-icon"><i class="fa fa-globe"></i></div>
@@ -82,9 +56,9 @@
                     <p>Company and institution websites that load quickly and read well on a phone.</p>
                 </div>
                 <div class="ve-service-card">
-                    <div class="ve-service-icon"><i class="fa fa-comments"></i></div>
-                    <h4>SMS and WhatsApp messaging</h4>
-                    <p>Reminders and confirmations sent automatically from your system.</p>
+                    <div class="ve-service-icon"><i class="fa fa-refresh"></i></div>
+                    <h4>Workflow automations</h4>
+                    <p>SMS, WhatsApp and email steps, approvals and reports that run on their own once set up.</p>
                 </div>
                 <div class="ve-service-card">
                     <div class="ve-service-icon"><i class="fa fa-wrench"></i></div>
@@ -149,171 +123,16 @@
         </div>
     </section>
 
-    <!-- E) HOW A PROJECT RUNS -->
-    <section class="ve-process-section">
-        <div class="container">
-            <div class="ve-section-header text-center" style="margin-bottom:0;">
-                <span class="ve-section-tag">Our Process</span>
-                <h2>How a project <span>runs</span></h2>
-            </div>
-            <ol class="ve-process-list" style="margin-top:50px;">
-                <li class="ve-process-step">
-                    <div class="ve-process-num" aria-hidden="true">01</div>
-                    <h5>Tell us the problem</h5>
-                    <p>We meet, or talk by phone, and look at the forms and registers you use now.</p>
-                </li>
-                <li class="ve-process-step">
-                    <div class="ve-process-num" aria-hidden="true">02</div>
-                    <h5>Get a written quote</h5>
-                    <p>It lists what we will build, the price and the timeline.</p>
-                </li>
-                <li class="ve-process-step">
-                    <div class="ve-process-num" aria-hidden="true">03</div>
-                    <h5>Try it as we build</h5>
-                    <p>You test working parts early and tell us what to change.</p>
-                </li>
-                <li class="ve-process-step">
-                    <div class="ve-process-num" aria-hidden="true">04</div>
-                    <h5>Go live with support</h5>
-                    <p>We train your team, move your records in and stay on call.</p>
-                </li>
-            </ol>
-        </div>
-    </section>
 
-    <!-- F) ENQUIRY -->
-    <section class="ve-section ve-dark-section" id="enquiry">
-        <div class="container">
-            <div class="row">
-                <div class="col-12 col-lg-5">
-                    <div class="ve-enquiry-intro">
-                        <span class="ve-section-tag">Enquiry</span>
-                        <h2>Tell us what you need <span>built</span></h2>
-                        <p>Describe the work in your own words, in Swahili or English. You do not need a technical document.</p>
-                        <ul class="ve-enquiry-contact">
-                            <li><a href="tel:+255715757272"><i class="fa fa-phone"></i> +255 715 757272</a></li>
-                            <li><a href="https://wa.me/255715757272" target="_blank" rel="noopener"><i class="fa fa-whatsapp"></i> WhatsApp +255 715 757272</a></li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-12 col-lg-7">
-                    <div class="ve-contact-form-wrap">
-                        <h3>Send an enquiry</h3>
-                        <!-- Same submission method as the contact form (action="#"). Neither form is connected to email or a server script yet. -->
-                        <form class="ve-contact-form" action="#" method="post">
-                            <div class="ve-form-row">
-                                <div class="ve-form-group">
-                                    <label for="enq-name">Full name</label>
-                                    <input type="text" id="enq-name" name="full_name" autocomplete="name" placeholder="Your full name" required>
-                                </div>
-                                <div class="ve-form-group">
-                                    <label for="enq-org">Organisation</label>
-                                    <input type="text" id="enq-org" name="organisation" autocomplete="organization" placeholder="Your organisation name">
-                                </div>
-                            </div>
-                            <div class="ve-form-row">
-                                <div class="ve-form-group">
-                                    <label for="enq-phone">Phone or WhatsApp</label>
-                                    <input type="tel" id="enq-phone" name="phone" autocomplete="tel" placeholder="+255 7XX XXX XXX" required>
-                                </div>
-                                <div class="ve-form-group">
-                                    <label for="enq-email">Email</label>
-                                    <input type="email" id="enq-email" name="email" autocomplete="email" placeholder="your@email.com">
-                                </div>
-                            </div>
-                            <div class="ve-form-group">
-                                <label for="enq-need">What do you need?</label>
-                                <select id="enq-need" name="need" required>
-                                    <option value="">Select one</option>
-                                    <option>A new system</option>
-                                    <option>A website</option>
-                                    <option>SMS or WhatsApp messaging</option>
-                                    <option>Help with an existing system</option>
-                                    <option>eMichango for our group</option>
-                                </select>
-                            </div>
-                            <div class="ve-form-group">
-                                <label for="enq-details">Describe the work</label>
-                                <textarea id="enq-details" name="details" rows="6" placeholder="What do you do now, what is not working, and what would you like the system to do?" required></textarea>
-                            </div>
-                            <button type="submit" class="ve-btn-primary" style="border:none; cursor:pointer;">Send enquiry <i class="fa fa-arrow-right"></i></button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <footer class="ve-footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-12 col-sm-6 col-lg-3 mb-50">
-                    <div class="ve-footer-brand">
-                        <a href="index.html" class="ve-footer-logo"><img src="img/core-img/exolute-logo-light.png" alt="Exolute Company Limited" class="ve-logo-img"></a>
-                        <p>Building materials, office supplies and software for organisations across Tanzania.</p>
-                        <div class="ve-social">
-                            <a href="#" aria-label="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a>
-                            <a href="#" aria-label="LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-                            <a href="https://wa.me/255715123123" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fa fa-whatsapp" aria-hidden="true"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-sm-6 col-lg-2 mb-50">
-                    <h5 class="ve-footer-title">Quick Links</h5>
-                    <ul class="ve-footer-links">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="services.html">Supplies</a></li>
-                        <li><a href="software.html">Software</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="col-12 col-sm-6 col-lg-3 mb-50">
-                    <h5 class="ve-footer-title">Supplies</h5>
-                    <ul class="ve-footer-links">
-                        <li><a href="services.html">Doors, Windows & Glass</a></li>
-                        <li><a href="services.html">Plumbing Fixtures</a></li>
-                        <li><a href="services.html">Timber & Metal Products</a></li>
-                        <li><a href="services.html">Floor Coverings & Tiles</a></li>
-                        <li><a href="services.html">Structural Building Products</a></li>
-                        <li><a href="services.html">Office Equipment & Furniture</a></li>
-                    </ul>
-                </div>
-                <div class="col-12 col-sm-6 col-lg-2 mb-50">
-                    <h5 class="ve-footer-title">Software</h5>
-                    <ul class="ve-footer-links">
-                        <li><a href="https://emichango.co.tz" target="_blank" rel="noopener">eMichango</a></li>
-                        <li><a href="software.html#services">Software development</a></li>
-                        <li><a href="software.html#services">Support & training</a></li>
-                    </ul>
-                </div>
-                <div class="col-12 col-sm-6 col-lg-2 mb-50">
-                    <h5 class="ve-footer-title">Get In Touch</h5>
-                    <ul class="ve-footer-contact">
-                        <li><i class="fa fa-map-marker"></i> Dar es Salaam, Tanzania</li>
-                        <li><i class="fa fa-phone"></i> +255 715 123 123</li>
-                        <li><i class="fa fa-whatsapp"></i> +255 715 123 123</li>
-                        <li><i class="fa fa-envelope"></i> info@exolute.co.tz</li>
-                        <li><i class="fa fa-clock-o"></i> Mon–Fri, 8am – 5pm</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        <div class="ve-footer-bottom">
-            <div class="container">
-                <div class="ve-footer-bottom-inner">
-                    <p>Copyright &copy; <script>document.write(new Date().getFullYear());</script> Exolute Company Limited. All Rights Reserved.</p>
-                    <ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Use</a></li></ul>
-                </div>
-            </div>
-        </div>
-    </footer>
+    <div id="site-footer"></div>
 
     <script src="js/jquery/jquery-2.2.4.min.js"></script>
     <script src="js/bootstrap/popper.min.js"></script>
     <script src="js/bootstrap/bootstrap.min.js"></script>
     <script src="js/plugins/plugins.js"></script>
     <script src="js/active.js"></script>
+    <script src="js/layout.js"></script>
     <script src="js/vaultedge.js"></script>
 </body>
 </html>

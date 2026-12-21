@@ -12,14 +12,14 @@ window.addEventListener('scroll', function() {
     }
 });
 
-// Mobile menu toggle
-var toggler = document.getElementById('ve-toggle');
-var mobileMenu = document.getElementById('ve-mobile-menu');
-if (toggler && mobileMenu) {
-    toggler.addEventListener('click', function() {
-        mobileMenu.classList.toggle('open');
-    });
-}
+// Mobile menu toggle (delegated, because the header is loaded by js/layout.js after the page)
+document.addEventListener('click', function(e) {
+    var toggler = e.target.closest ? e.target.closest('#ve-toggle') : null;
+    var mobileMenu = document.getElementById('ve-mobile-menu');
+    if (!toggler || !mobileMenu) return;
+    var open = mobileMenu.classList.toggle('open');
+    toggler.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
 
 // Counter animation
 function animateCounters() {

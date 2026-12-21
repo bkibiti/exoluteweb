@@ -495,6 +495,11 @@ body { padding-top:0; }
 .ve-footer-logo .ve-logo-img { height: 80px; margin: -10px 0 0 -12px; }
 @media (max-width:767px) { .ve-logo-img { height: 62px; } }
 
+/* ---- Shared header/footer slots (filled by js/layout.js) ---- */
+/* Navy bar in the header's place until partials/header.html arrives, so nothing jumps */
+#site-header { position: fixed; top: 0; left: 0; right: 0; height: 72px; background: var(--ve-dark); z-index: 9999; }
+#site-footer { min-height: 400px; background: var(--ve-dark); }
+
 /* ---- Forms: long option text must not widen the page ---- */
 .ve-form-row > .ve-form-group { min-width: 0; }
 .ve-form-group select, .ve-form-group input, .ve-form-group textarea { width: 100%; max-width: 100%; min-width: 0; }
