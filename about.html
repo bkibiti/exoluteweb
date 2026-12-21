@@ -9,6 +9,43 @@
     <link rel="icon" type="image/png" href="img/core-img/exolute-mark.png">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="css/custom-override.css">
+    <style>
+    .xa{--navy:#0d2145;--gold:#c9a84c;--ink:#1b2a41;--body:#465368;--line:#dde2ea;font-family:"DM Sans",sans-serif;color:var(--body);background:#fff}
+    .xa *{box-sizing:border-box}
+    .xa h1,.xa h2,.xa h3{font-family:"Nunito",sans-serif;color:var(--ink);margin:0;letter-spacing:-.01em;text-wrap:balance}
+    .xa p,.xa li,.xa dt,.xa dd{font-size:17px;line-height:1.7;color:var(--body);margin:0}
+    .xa ul,.xa dl{list-style:none;margin:0;padding:0}
+    .xa-wrap{max-width:1140px;margin:0 auto;padding:0 15px}
+    @media(min-width:576px) and (max-width:767px){.xa-wrap{max-width:540px}}
+    @media(min-width:768px) and (max-width:991px){.xa-wrap{max-width:720px}}
+    @media(min-width:992px) and (max-width:1199px){.xa-wrap{max-width:960px}}
+    .xa-hero{background:var(--navy);padding:152px 0 72px}
+    .xa-hero h1{color:#fff;font-size:clamp(34px,5vw,52px);line-height:1.12;font-weight:800;max-width:17em}
+    .xa-hero p{color:#d3dbe8;font-size:19px;max-width:38em;margin-top:22px}
+    .xa-sec{padding:80px 0}
+    .xa-sec h2{font-size:clamp(27px,3.4vw,36px);line-height:1.2;font-weight:800}
+    .xa-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 64px}
+    .xa-prose p+p{margin-top:20px}
+    .xa-reg{margin-top:44px!important;border-top:2px solid var(--navy)}
+    .xa-reg div{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:15px 0;border-bottom:1px solid var(--line)}
+    .xa-reg dt{font-weight:700;color:var(--ink)}
+    .xa-tint{background:#f4f6f9}
+    .xa-two{display:grid;grid-template-columns:1fr 1fr;gap:48px 64px;margin-top:40px}
+    .xa-two h3{font-size:22px;font-weight:800;padding-bottom:14px;border-bottom:2px solid var(--gold)}
+    .xa-two li{padding:11px 0;border-bottom:1px solid var(--line)}
+    .xa-two a{display:inline-block;margin-top:20px;font-size:17px;font-weight:700;color:var(--navy);text-decoration:underline;text-underline-offset:4px}
+    .xa-stmt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 64px;padding:36px 0;border-top:1px solid var(--line)}
+    .xa-stmt:first-child{border-top:0;padding-top:0}
+    .xa-stmt:last-child{padding-bottom:0}
+    .xa-cta{background:var(--navy);padding:56px 0}
+    .xa-cta .xa-wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+    .xa-cta h2{color:#fff;font-size:28px;font-weight:800}
+    .xa-cta p{color:#d3dbe8;margin-top:6px}
+    .xa-btn{display:inline-block;background:var(--gold);color:var(--navy);font-size:17px;font-weight:700;padding:14px 28px;border-radius:6px}
+    .xa-btn:hover,.xa-btn:focus{background:#dcbd66;color:var(--navy)}
+    .xa a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+    @media(max-width:767px){.xa-hero{padding:120px 0 52px}.xa-sec{padding:56px 0}.xa-split,.xa-two,.xa-stmt{grid-template-columns:minmax(0,1fr)}.xa-reg div{grid-template-columns:76px 1fr}}
+    </style>
 </head>
 <body>
     <div class="preloader d-flex align-items-center justify-content-center">
@@ -17,78 +54,38 @@
 
     <div id="site-header"></div>
 
-    <section class="ve-page-hero ve-page-hero-sm">
-        <div class="container ve-page-hero-content">
-            <ul class="ve-breadcrumb">
-                <li><a href="index.html">Home</a></li>
-                <li class="active">About Us</li>
-            </ul>
-            <h1>About <span>Us</span></h1>
-        </div>
-    </section>
+    <main class="xa" id="about-main">
 
-    <!-- WHO WE ARE -->
-    <section class="ve-section">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-12 col-lg-5">
-                    <div class="ve-about-img-stack wow fadeInLeft">
-                        <div class="ve-about-img-1 bg-img" style="background-image:url(img/bg-img/8.jpg);"></div>
-                        <div class="ve-about-stat">
-                            <strong>11</strong>
-                            <span>NeST Approved Categories</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-lg-7 wow fadeInRight">
-                    <div class="ve-about-text">
-                        <span class="ve-section-tag">Who We Are</span>
-                        <h2>Exolute Company <span>Limited</span></h2>
-                        <p class="ve-lead">We are a registered Tanzanian company. We supply building materials, hardware and office supplies to government and private sector clients, and we build the software that organisations use to run their work.</p>
-                        <p>Exolute Company Limited is headquartered in Dar es Salaam and operates across all regions of Tanzania. We hold NeST approval across 11 product categories, covering the full spectrum of building material needs, from structural products and floor coverings to plumbing fixtures, timber, paint, and office furniture.</p>
-                        <p>Software is our newest line of work. We build web systems, websites and SMS and WhatsApp messaging for schools, groups and institutions, and we run our own product, eMichango, for event contributions. Our NeST approval applies to our supply categories, not to software.</p>
-                        <p>We were established with a clear purpose: to be a reliable, compliant, and competitive supply partner that government institutions and contractors can depend on, from the quotation stage through to final delivery. Beyond Excellence is not just our tagline. It is the standard we hold ourselves to on every order we fulfill.</p>
-                        <div class="ve-about-features">
-                            <div class="ve-af-item"><i class="fa fa-check-circle"></i> NeST approved: 11 product categories</div>
-                            <div class="ve-af-item"><i class="fa fa-check-circle"></i> BRELA registered company</div>
-                            <div class="ve-af-item"><i class="fa fa-check-circle"></i> TRA tax compliant</div>
-                            <div class="ve-af-item"><i class="fa fa-check-circle"></i> PPRA supplier portal registered</div>
-                            <div class="ve-af-item"><i class="fa fa-check-circle"></i> Nationwide delivery capability</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <section class="xa-hero"><div class="xa-wrap">
+      <h1>A supply and software partner for organisations across Tanzania</h1>
+      <p>Exolute Company Limited supplies building materials, hardware and office supplies to government and private sector clients, and builds the software that organisations use to run their work.</p>
+    </div></section>
 
-    <!-- MISSION / VISION / VALUES -->
-    <section class="ve-mvv-section">
-        <div class="container">
-            <div class="ve-section-header text-center">
-                <span class="ve-section-tag">Our Foundation</span>
-                <h2>Mission, Vision & <span>Values</span></h2>
-            </div>
-            <div class="ve-mvv-grid">
-                <div class="ve-mvv-card wow fadeInUp" data-wow-delay="100ms">
-                    <div class="ve-mvv-icon"><i class="fa fa-bullseye"></i></div>
-                    <h4>Our Mission</h4>
-                    <p>To supply quality building materials and office products, and to build software that works the way our clients work, for Tanzania's government and private sector. We do it reliably, at competitive prices, and with full accountability on every contract we undertake.</p>
-                </div>
-                <div class="ve-mvv-card wow fadeInUp" data-wow-delay="250ms">
-                    <div class="ve-mvv-icon"><i class="fa fa-eye"></i></div>
-                    <h4>Our Vision</h4>
-                    <p>To be Tanzania's most trusted supply company, known for product quality, delivery reliability, and the integrity we bring to every tender submission and client relationship.</p>
-                </div>
-                <div class="ve-mvv-card wow fadeInUp" data-wow-delay="400ms">
-                    <div class="ve-mvv-icon"><i class="fa fa-star"></i></div>
-                    <h4>Our Values</h4>
-                    <p>Quality, reliability, transparency, and accountability on every order, every delivery, and every contract we sign. We operate with the standards that government and institutional clients demand and deserve.</p>
-                </div>
-            </div>
+    <section class="xa-sec"><div class="xa-wrap xa-split">
+      <h2>Who we are</h2>
+      <div>
+        <div class="xa-prose">
+          <p>We are a registered Tanzanian company, headquartered in Dar es Salaam and operating across all regions of the country, with nationwide delivery.</p>
+          <p>We were established to be a reliable, compliant and competitive supply partner that government institutions and contractors can depend on, from the quotation stage through to final delivery. Beyond Excellence is the standard we hold ourselves to on every order we fulfil.</p>
         </div>
-    </section>
+        <dl class="xa-reg">
+          <div><dt>NeST</dt><dd>Approved in 11 product categories</dd></div>
+          <div><dt>BRELA</dt><dd>Registered company</dd></div>
+          <div><dt>TRA</dt><dd>Tax compliant</dd></div>
+          <div><dt>PPRA</dt><dd>Registered on the supplier portal</dd></div>
+        </dl>
+      </div>
+    </div></section>
 
-    
+
+    <section class="xa-sec"><div class="xa-wrap">
+      <div class="xa-stmt"><h2>Our mission</h2><p>To supply quality building materials and office products, and to build software that works the way our clients work, for Tanzania's government and private sector. We do it reliably, at competitive prices, and with full accountability on every contract we undertake.</p></div>
+      <div class="xa-stmt"><h2>Our vision</h2><p>To be Tanzania's most trusted supply company, known for product quality, delivery reliability, and the integrity we bring to every tender submission and client relationship.</p></div>
+      <div class="xa-stmt"><h2>Our values</h2><p>Quality, reliability, transparency and accountability on every order, every delivery and every contract we sign. We operate to the standards that government and institutional clients demand and deserve.</p></div>
+    </div></section>
+
+  
+    </main>
 
     <div id="site-footer"></div>
 
