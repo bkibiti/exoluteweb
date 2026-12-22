@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="About Exolute Company Limited. NeST-approved supplier of building materials and office supplies in Tanzania, and builder of web systems and the eMichango contributions product. BRELA registered, TRA compliant, PPRA registered.">
+    <meta name="description" content="About Exolute Company Limited, a registered Tanzanian company based in Dar es Salaam working in supplies, software development and data analytics.">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>About Us | Exolute Company Limited</title>
@@ -19,9 +19,6 @@
     @media(min-width:576px) and (max-width:767px){.xa-wrap{max-width:540px}}
     @media(min-width:768px) and (max-width:991px){.xa-wrap{max-width:720px}}
     @media(min-width:992px) and (max-width:1199px){.xa-wrap{max-width:960px}}
-    .xa-hero{background:var(--navy);padding:152px 0 72px}
-    .xa-hero h1{color:#fff;font-size:clamp(34px,5vw,52px);line-height:1.12;font-weight:800;max-width:17em}
-    .xa-hero p{color:#d3dbe8;font-size:19px;max-width:38em;margin-top:22px}
     .xa-sec{padding:80px 0}
     .xa-sec h2{font-size:clamp(27px,3.4vw,36px);line-height:1.2;font-weight:800}
     .xa-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 64px}
@@ -34,9 +31,11 @@
     .xa-two h3{font-size:22px;font-weight:800;padding-bottom:14px;border-bottom:2px solid var(--gold)}
     .xa-two li{padding:11px 0;border-bottom:1px solid var(--line)}
     .xa-two a{display:inline-block;margin-top:20px;font-size:17px;font-weight:700;color:var(--navy);text-decoration:underline;text-underline-offset:4px}
-    .xa-stmt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 64px;padding:36px 0;border-top:1px solid var(--line)}
-    .xa-stmt:first-child{border-top:0;padding-top:0}
-    .xa-stmt:last-child{padding-bottom:0}
+    .xa-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+    .xa-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:34px 30px;box-shadow:0 6px 20px rgba(13,33,69,.05)}
+    .xa-card-ic{width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:18px}
+    .xa-card h3{font-size:21px;font-weight:800;margin-bottom:10px}
+    .xa-card p{font-size:16px}
     .xa-cta{background:var(--navy);padding:56px 0}
     .xa-cta .xa-wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
     .xa-cta h2{color:#fff;font-size:28px;font-weight:800}
@@ -44,7 +43,8 @@
     .xa-btn{display:inline-block;background:var(--gold);color:var(--navy);font-size:17px;font-weight:700;padding:14px 28px;border-radius:6px}
     .xa-btn:hover,.xa-btn:focus{background:#dcbd66;color:var(--navy)}
     .xa a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-    @media(max-width:767px){.xa-hero{padding:120px 0 52px}.xa-sec{padding:56px 0}.xa-split,.xa-two,.xa-stmt{grid-template-columns:minmax(0,1fr)}.xa-reg div{grid-template-columns:76px 1fr}}
+    @media(max-width:767px){.xa-sec{padding:56px 0}.xa-split,.xa-two{grid-template-columns:minmax(0,1fr)}.xa-cards{grid-template-columns:1fr}.xa-reg div{grid-template-columns:76px 1fr}}
+    @media(min-width:768px) and (max-width:991px){.xa-cards{grid-template-columns:1fr 1fr}}
     </style>
 </head>
 <body>
@@ -54,34 +54,54 @@
 
     <div id="site-header"></div>
 
-    <main class="xa" id="about-main">
+    <section class="ve-section ve-services-section ve-intro">
+        <div class="container">
+            <div class="ve-section-header text-center">
+                <span class="ve-section-tag">About us</span>
+                <h1>A Tanzanian company working in <span>supplies, software and data</span></h1>
+                <p>Exolute Company Limited serves government institutions, private companies and projects from its base in Dar es Salaam.</p>
+            </div>
+        </div>
+    </section>
 
-    <section class="xa-hero"><div class="xa-wrap">
-      <h1>A supply and software partner for organisations across Tanzania</h1>
-      <p>Exolute Company Limited supplies building materials, hardware and office supplies to government and private sector clients, and builds the software that organisations use to run their work.</p>
-    </div></section>
+    <main class="xa" id="about-main">
 
     <section class="xa-sec"><div class="xa-wrap xa-split">
       <h2>Who we are</h2>
       <div>
         <div class="xa-prose">
-          <p>We are a registered Tanzanian company, headquartered in Dar es Salaam and operating across all regions of the country, with nationwide delivery.</p>
-          <p>We were established to be a reliable, compliant and competitive supply partner that government institutions and contractors can depend on, from the quotation stage through to final delivery. Beyond Excellence is the standard we hold ourselves to on every order we fulfil.</p>
+          <p>Exolute is a registered Tanzanian company with three areas of work: the supply of building materials and office supplies, software development, and data analytics.</p>
+          <p>On the supply side, we are approved on NeST and deliver across mainland Tanzania. Our software team builds web systems and websites, and develops eMichango, our own application for managing event contributions. Our analytics work covers data collection, data cleaning, dashboards and reports.</p>
+          <p>Our tagline, Beyond Excellence, is the standard we set for ourselves: agree the requirement clearly, deliver what was agreed, and stay available afterwards.</p>
         </div>
         <dl class="xa-reg">
-          <div><dt>NeST</dt><dd>Approved in 11 product categories</dd></div>
+          <div><dt>NeST</dt><dd>Approved supplier</dd></div>
           <div><dt>BRELA</dt><dd>Registered company</dd></div>
           <div><dt>TRA</dt><dd>Tax compliant</dd></div>
-          <div><dt>PPRA</dt><dd>Registered on the supplier portal</dd></div>
+         
         </dl>
       </div>
     </div></section>
 
 
-    <section class="xa-sec"><div class="xa-wrap">
-      <div class="xa-stmt"><h2>Our mission</h2><p>To supply quality building materials and office products, and to build software that works the way our clients work, for Tanzania's government and private sector. We do it reliably, at competitive prices, and with full accountability on every contract we undertake.</p></div>
-      <div class="xa-stmt"><h2>Our vision</h2><p>To be Tanzania's most trusted supply company, known for product quality, delivery reliability, and the integrity we bring to every tender submission and client relationship.</p></div>
-      <div class="xa-stmt"><h2>Our values</h2><p>Quality, reliability, transparency and accountability on every order, every delivery and every contract we sign. We operate to the standards that government and institutional clients demand and deserve.</p></div>
+    <section class="xa-sec xa-tint"><div class="xa-wrap">
+      <div class="xa-cards">
+        <div class="xa-card">
+          <div class="xa-card-ic"><i class="fa fa-bullseye"></i></div>
+          <h3>Our mission</h3>
+          <p>To supply quality materials, build software that fits the way our clients work, and give them data they can rely on when making decisions.</p>
+        </div>
+        <div class="xa-card">
+          <div class="xa-card-ic"><i class="fa fa-eye"></i></div>
+          <h3>Our vision</h3>
+          <p>To be one of Tanzania's most trusted companies in supplies, software and data analytics.</p>
+        </div>
+        <div class="xa-card">
+          <div class="xa-card-ic"><i class="fa fa-balance-scale"></i></div>
+          <h3>Our values</h3>
+          <p>Quality in what we deliver. Reliability on dates and commitments. Transparency in our prices and documents. Accountability for the result, including after delivery.</p>
+        </div>
+      </div>
     </div></section>
 
   

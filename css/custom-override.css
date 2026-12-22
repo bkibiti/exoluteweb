@@ -80,8 +80,12 @@ h1,h2,h3,h4,h5,h6 { font-family: 'Nunito', sans-serif; color: var(--ve-dark); }
 .ve-stat-divider { width:1px; height:40px; background:rgba(255,255,255,0.15); }
 
 .ve-hero-right { flex:0 0 45%; position:relative; overflow:hidden; }
-.ve-hero-img-main { position:absolute; inset:0; background-size:cover; background-position:center; }
-.ve-hero-img-main::after { content:''; position:absolute; inset:0; background:linear-gradient(120deg, var(--ve-dark) 0%, transparent 40%); }
+.ve-hero-graphic { position:absolute; inset:0; background:linear-gradient(135deg, var(--ve-dark2) 0%, var(--ve-navy) 100%); display:flex; align-items:center; justify-content:center; }
+.ve-hero-graphic::before { content:''; position:absolute; inset:0; background-image:repeating-linear-gradient(135deg, rgba(255,255,255,0.05) 0 2px, transparent 2px 60px); }
+.ve-hero-graphic::after { content:''; position:absolute; width:480px; height:480px; border-radius:50%; background:radial-gradient(circle, rgba(201,168,76,0.18) 0%, transparent 70%); }
+.ve-hero-tiles { position:relative; z-index:2; display:grid; grid-template-columns:repeat(2,110px); gap:22px; }
+.ve-hero-tile { width:110px; height:110px; border-radius:20px; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.14); backdrop-filter:blur(6px); display:flex; align-items:center; justify-content:center; font-size:34px; color:var(--ve-gold); box-shadow:0 20px 40px rgba(0,0,0,0.25); }
+.ve-hero-tile--offset { margin-top:34px; }
 .ve-float-card { position:absolute; top:60px; right:60px; z-index:4; background:rgba(255,255,255,0.95); border-radius:14px; padding:16px 20px; display:flex; align-items:center; gap:14px; box-shadow:0 20px 50px rgba(0,0,0,0.35); }
 .ve-float-card i { font-size:28px; color:var(--ve-gold); }
 .ve-float-card strong { display:block; font-size:20px; font-family:'Nunito',sans-serif; font-weight:900; color:var(--ve-dark); }
@@ -116,6 +120,9 @@ h1,h2,h3,h4,h5,h6 { font-family: 'Nunito', sans-serif; color: var(--ve-dark); }
 .ve-whyus-section { background:#fff; }
 .ve-whyus-img-wrap { position:relative; padding-bottom:40px; padding-right:40px; }
 .ve-whyus-img-main { height:480px; border-radius:16px; background-size:cover; background-position:center; }
+.ve-whyus-graphic { background:linear-gradient(145deg, var(--ve-dark) 0%, var(--ve-dark2) 100%); position:relative; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.ve-whyus-graphic::before { content:''; position:absolute; inset:0; background-image:radial-gradient(rgba(255,255,255,0.09) 1.5px, transparent 1.5px); background-size:26px 26px; }
+.ve-whyus-graphic i { position:relative; z-index:2; font-size:140px; color:var(--ve-gold); opacity:0.9; filter:drop-shadow(0 20px 40px rgba(0,0,0,0.3)); }
 .ve-whyus-badge { position:absolute; bottom:0; right:0; background:var(--ve-gold); border-radius:14px; padding:22px 28px; text-align:center; min-width:160px; }
 .ve-whyus-badge strong { display:block; font-size:36px; font-family:'Nunito',sans-serif; font-weight:900; color:var(--ve-dark); }
 .ve-whyus-badge span { font-size:12px; font-weight:600; color:var(--ve-dark); opacity:0.7; text-transform:uppercase; letter-spacing:0.8px; }
@@ -512,3 +519,21 @@ body { padding-top:0; }
   .ve-hero-btns a { text-align: center; }
 }
 /* ============================ END SOFTWARE & DIGITAL SERVICES UPDATE */
+
+/* ---- Page intro (Home, About Us): same look as .ve-section-header on the other pages ---- */
+.ve-intro { padding: 90px 0 40px; }
+.ve-intro .ve-section-header { margin-bottom: 0; }
+.ve-section-header h1 { font-size: 32px; font-weight: 800; color: var(--ve-dark); margin-bottom: 14px; line-height: 1.25; }
+.ve-section-header h1 span { color: var(--ve-gold); }
+@media (max-width:767px) { .ve-section-header h1 { font-size: 28px; } }
+
+/* ---- Home: Our services (white band, heading left and text right, tinted cards) ---- */
+.ve-home-services { background: #fff; padding: 72px 0; }
+.ve-section-header--split { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px 48px; padding-bottom: 24px; margin-bottom: 32px; border-bottom: 2px solid var(--ve-gold); }
+.ve-section-header--split h2 { margin-bottom: 0; }
+.ve-section-header--split p { margin: 0; max-width: 400px; line-height: 1.7; }
+.ve-home-services .ve-service-card { background: var(--ve-light); }
+@media (max-width:767px) {
+  .ve-home-services { padding: 52px 0; }
+  .ve-section-header--split { flex-direction: column; align-items: flex-start; }
+}
