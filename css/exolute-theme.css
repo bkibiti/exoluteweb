@@ -165,6 +165,12 @@ h1, h2, h3, h4, h5, h6, .xa h1, .xa h2, .xa h3 { font-family: var(--ex-font); co
 .ve-ca-hours { background: var(--ex-hero); }
 .ve-ca-hours ul li span { color: rgba(255,255,255,.78); }
 
+.ex-form-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.ve-btn-primary:disabled { opacity: .6; cursor: default; transform: none; box-shadow: none; }
+.ex-form-status { margin: 0; padding: 14px 18px; border-radius: 12px; font-size: 15px; line-height: 1.6; }
+.ex-form-status.is-ok { background: #E5F5EC; color: #14603A; }
+.ex-form-status.is-error { background: #FCEBEA; color: #8F1F17; }
+
 /* ---- Footer ---- */
 .ve-footer, #site-footer { background: #071226; }
 .ve-footer { border-top: 0; }

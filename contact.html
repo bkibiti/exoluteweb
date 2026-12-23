@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="css/custom-override.css">
-    <link rel="stylesheet" href="css/exolute-theme.css?v=4">
+    <link rel="stylesheet" href="css/exolute-theme.css?v=5">
 </head>
 <body>
     <div id="site-header"></div>
@@ -30,31 +30,35 @@
             <div class="row">
                 <div class="col-12 col-lg-8 wow fadeInLeft">
                     <div class="ve-contact-form-wrap">
-                        <form class="ve-contact-form" action="#" method="post">
+                        <form class="ve-contact-form" id="request-form" action="send-request.php" method="post">
+                            <div class="ex-form-trap" aria-hidden="true">
+                                <label for="ct-website">Leave this empty</label>
+                                <input type="text" id="ct-website" name="website" tabindex="-1" autocomplete="off">
+                            </div>
                             <div class="ve-form-row">
                                 <div class="ve-form-group">
                                     <label for="ct-name">Full name</label>
-                                    <input type="text" id="ct-name" placeholder="Your full name" required>
+                                    <input type="text" id="ct-name" name="name" autocomplete="name" maxlength="150" placeholder="Your full name" required>
                                 </div>
                                 <div class="ve-form-group">
                                     <label for="ct-org">Organisation</label>
-                                    <input type="text" id="ct-org" placeholder="Your organisation name" required>
+                                    <input type="text" id="ct-org" name="organisation" autocomplete="organization" maxlength="150" placeholder="Your organisation name" required>
                                 </div>
                             </div>
                             <div class="ve-form-row">
                                 <div class="ve-form-group">
                                     <label for="ct-phone">Phone or WhatsApp</label>
-                                    <input type="tel" id="ct-phone" placeholder="+255 7XX XXX XXX" required>
+                                    <input type="tel" id="ct-phone" name="phone" autocomplete="tel" maxlength="50" placeholder="+255 7XX XXX XXX" required>
                                 </div>
                                 <div class="ve-form-group">
                                     <label for="ct-email">Email address</label>
-                                    <input type="email" id="ct-email" placeholder="your@email.com">
+                                    <input type="email" id="ct-email" name="email" autocomplete="email" maxlength="150" placeholder="your@email.com">
                                 </div>
                             </div>
                             <div class="ve-form-row">
                                 <div class="ve-form-group">
                                     <label for="ct-category">Service or product</label>
-                                    <select id="ct-category">
+                                    <select id="ct-category" name="category">
                                         <option value="">Select an option</option>
                                         <optgroup label="Supplies">
                                         <option>Doors, windows and glass</option>
@@ -84,14 +88,15 @@
                                 </div>
                                 <div class="ve-form-group">
                                     <label for="ct-location">Location</label>
-                                    <input type="text" id="ct-location" placeholder="e.g. Dar es Salaam, Dodoma, Mwanza">
+                                    <input type="text" id="ct-location" name="location" maxlength="150" placeholder="e.g. Dar es Salaam, Dodoma, Mwanza">
                                 </div>
                             </div>
                             <div class="ve-form-group">
                                 <label for="ct-details">Details of your request</label>
-                                <textarea id="ct-details" rows="6" placeholder="For supplies, list the items, quantities and sizes. For software, describe the work and when you need it." required></textarea>
+                                <textarea id="ct-details" name="details" maxlength="5000" rows="6" placeholder="For supplies, list the items, quantities and sizes. For software, describe the work and when you need it." required></textarea>
                             </div>
                             <button type="submit" class="ve-btn-primary">Send request <i class="fa fa-arrow-right"></i></button>
+                            <p id="request-status" class="ex-form-status" role="status" hidden></p>
                         </form>
                     </div>
                 </div>
@@ -130,5 +135,6 @@
     <script src="js/active.js"></script>
     <script src="js/layout.js"></script>
     <script src="js/vaultedge.js"></script>
+    <script src="js/contact-form.js"></script>
 </body>
 </html>
